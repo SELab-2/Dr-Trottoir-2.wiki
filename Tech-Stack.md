@@ -3,5 +3,5 @@
 - Next (13)
 - Tailwind CSS
 ## Backend
-- Next (13)
+- Express
 - MongoDB
