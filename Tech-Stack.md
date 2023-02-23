@@ -3,5 +3,4 @@
 - Next (13)
 - Tailwind CSS
 ## Backend
-- Express
-- MongoDB
+- Django
