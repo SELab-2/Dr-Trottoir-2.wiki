@@ -35,6 +35,6 @@ You will still need to manually make superusers and run migrations for safety re
 
 # Shuting down containers
 
-`docker-compose down -v` to stop all containers.
+`docker-compose down` to stop all containers.
 
 `docker-compose down -v` to stopall containers and clear the database.
