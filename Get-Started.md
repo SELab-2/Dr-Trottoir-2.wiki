@@ -1,0 +1,40 @@
+This page explains how to get started with this project.
+All development and deployment will use docker.
+
+# Starting Development
+
+### Start and build docker containers
+
+- Navigate to the project root
+- Run `docker-compose up -d --build`
+
+Surf to `localhost:8000` to check if everything is working.
+
+This will do the following things:
+- Start django in development mode
+- Init and start the postgres database
+- Make any migrations
+- Create an superuser with login `admin` and password `admin`
+- Automatically update if any changes are made to the code
+
+# Starting Deployment
+
+### Start and build docker containers
+
+- Navigate to the project root
+- Run `docker-compose -f docker-compose.prod.yml up -d --build`
+
+Surf to `localhost:8000` to check if everything is working.
+
+This will do the following things:
+- Start gunicorn to host the deployed version of the django project
+- Init and start the postgres database
+- Start nginx
+
+You will still need to manually make superusers and run migrations for safety reasons.
+
+# Shuting down containers
+
+`docker-compose down -v` to stop all containers.
+
+`docker-compose down -v` to stopall containers and clear the database.
