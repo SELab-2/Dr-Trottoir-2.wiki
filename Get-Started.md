@@ -1,5 +1,5 @@
 This page explains how to get started with this project.
-All development and deployment will use docker.
+All development and deployment will use [docker compose](https://docs.docker.com/compose/).
 
 # Starting Development
 
