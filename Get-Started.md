@@ -31,7 +31,10 @@ This will do the following things:
 - Init and start the postgres database
 - Start nginx
 
-You will still need to manually make superusers and run migrations for safety reasons.
+You will still need to manually do the following things:
+- Make superusers `python manage.py createsuperuser`
+- Make migrations `python manage.py migrate`
+- Collect static files `python manage.py collectstatic`
 
 # Shuting down containers
 
