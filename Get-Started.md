@@ -8,7 +8,7 @@ All development and deployment will use [docker compose](https://docs.docker.com
 - Navigate to the project root
 - Run `docker-compose up -d --build`
 
-Surf to `localhost:8000` to check if everything is working.
+Surf to `localhost:3000` and `localhost:8000` to check if everything is working.
 
 This will do the following things:
 - Start django in development mode
@@ -25,7 +25,7 @@ This will do the following things:
 - Navigate to the project root
 - Run `docker-compose -f docker-compose.prod.yml up -d --build`
 
-Surf to `localhost:8000` to check if everything is working.
+Surf to `localhost` and `localhost/admin` to check if everything is working.
 
 This will do the following things:
 - Start gunicorn to host the deployed version of the django project
