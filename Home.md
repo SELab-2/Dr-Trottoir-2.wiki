@@ -1,1 +1,1 @@
-Welcome to the Dr-Trottoir-2 wiki!
+Welcome to the Dr-Trottoir by group 2 wiki.
