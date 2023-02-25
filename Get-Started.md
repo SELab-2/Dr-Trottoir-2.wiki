@@ -13,6 +13,7 @@ Surf to `localhost:8000` to check if everything is working.
 This will do the following things:
 - Start django in development mode
 - Init and start the postgres database
+- Start Next.js in development mode
 - Make any migrations
 - Create an superuser with login `admin` and password `admin`
 - Automatically update if any changes are made to the code
@@ -28,13 +29,14 @@ Surf to `localhost:8000` to check if everything is working.
 
 This will do the following things:
 - Start gunicorn to host the deployed version of the django project
+- Build and start the next.js server (this hosts it's own static files)
 - Init and start the postgres database
 - Start nginx
 
 You will still need to manually do the following things:
 - Make superusers `python manage.py createsuperuser`
 - Make migrations `python manage.py migrate`
-- Collect static files `python manage.py collectstatic`
+- Collect the Django static files `python manage.py collectstatic`
 
 # Shuting down containers
 
