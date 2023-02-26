@@ -10,6 +10,6 @@ Documentatie over unittest met django:
 * [django docs](https://docs.djangoproject.com/en/4.1/topics/testing/)
 * [mdn docs](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing)
 
-Enkele andere nuttige tools zijn:
+Some other useful tools:
 * Coverage testing met coverage.py, [Link](https://coverage.readthedocs.io/en/latest/)
 * Selenium, automate testing in a real browser.
