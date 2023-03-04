@@ -26,12 +26,13 @@ All the use cases are listed here. We first list them here and you can find bene
 * add a building to a specific route
 
 ## Details use cases
-DRAFT, To be translated
-| Titel                                  | create student/superstudent (admin)                                                                                                                                                                                                                                                   |
-|:--------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
+| Title                                  | create student/superstudent (admin)                                                                                                                                                                                                                                                   |
+|:---------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description                            | A new student must be created in the system.                                                                                                                                                                                                                         |
 | Pre-conditions                         | The administrator is logged in.                                                                                                                                                                                                                                                      |
 | Post-conditions                        | A new student has been added.                                                                                                                                                                                                                                                  |
 | actors                                 | Administrator                                                                                                                                                                                                                                                                     |
 | Normal flow                            | 1. Administrator chooses to create new user <br> 2. Admin fills in info of new user <br> 3. Admin confirms user creation <br> 4. System creates new user <br> 5. System creates a automatic message to the new user with an automatically generated password |
 | Alternative flow                       | Administrator does not confirm user creation: <br> 1. This will be aborted and returned to the previous screen.                                                                                                                                                         |
+
