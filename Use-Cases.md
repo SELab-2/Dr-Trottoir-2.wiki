@@ -26,6 +26,7 @@ All the use cases are listed here. We first list them here and you can find bene
 * add a building to a specific route
 
 ## Details use cases
+DRAFT, To be translated
 
  Titel                                  | Creëer student (Admin initiated)                                                                                                                                                                                                                                                  
 ----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
