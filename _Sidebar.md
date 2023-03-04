@@ -11,6 +11,7 @@
 - [Use Cases](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Use-Cases)
 ### Backend
 - [API](https://github.com/SELab-2/Dr-Trottoir-2/wiki/API)
+- [[DB Diagram]]
 
 
 
