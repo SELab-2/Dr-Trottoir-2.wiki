@@ -5,7 +5,6 @@ Guidelines on how to style the website and components are documented in this sec
 Guidelines:
 - [[Colors]]
 - [[Typography]]
-- [[Page Layouts]]
 - [[Spacing]]
 
 Components:
