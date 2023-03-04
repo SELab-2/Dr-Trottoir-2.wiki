@@ -27,29 +27,29 @@ All the use cases are listed here. We first list them here and you can find bene
 
 ## Details use cases
 
-| Title                                  | create student/superstudent (admin)                                                                                                                                                                                                                                                   |
-|:---------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description                            | A new student must be created in the system.                                                                                                                                                                                                                         |
-| Pre-conditions                         | The administrator is logged in.                                                                                                                                                                                                                                                      |
-| Post-conditions                        | A new student has been added.                                                                                                                                                                                                                                                  |
-| actors                                 | Administrator                                                                                                                                                                                                                                                                     |
-| Normal flow                            | 1. Administrator chooses to create new user <br> 2. Admin fills in info of new user <br> 3. Admin confirms user creation <br> 4. System creates new user <br> 5. System creates a automatic message to the new user with an automatically generated password |
-| Alternative flow                       | Administrator does not confirm user creation: <br> 1. This will be aborted and returned to the previous screen.                                                                                                                                                         |
+| Title            | create student/superstudent (admin)                                                                             |
+|:-----------------|:----------------------------------------------------------------------------------------------------------------|
+| Description      | A new student must be created in the system.                                                                    |
+| Pre-conditions   | The administrator is logged in.                                                                                 |
+| Post-conditions  | A new student has been added.                                                                                   |
+| actors           | Administrator                                                                                                   |
+| Normal flow      | 1. Administrator chooses to create new user <br> 2. Admin fills in info of new user <br> 3. Admin confirms user creation <br> 4. System creates new user <br> 5. System creates a automatic message to the new user with an automatically generated password  |
+| Alternative flow | Administrator does not confirm user creation: <br> 1. This will be aborted and returned to the previous screen. |
 
-| Title                            | Delete student (Admin initiated)                                                                                                                                                                                          |
-|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description                      | A student no longer works for the company and will be removed.                                                                                                                                                            |
-| Preconditions                    | The administrator is logged in and the student exists in the system.                                                                                                                                                      |
-| Post conditions                  | The student has been completely removed from the system.                                                                                                                                                                  |
-| Actors                           | Administrator                                                                                                                                                                                                             |
-| Normal flow                      | Administrator designates the assistant to be removed Admin clicks delete button System asks for confirmation Admin confirms System removes student System sends message to student that his account has been deactivated. |
-| Description of alternative flows | Administrator does not confirm user creation: This is aborted and returned to the previous screen.                                                                                                                        |
+| Title            | Delete student (Admin initiated)                                                                                   |
+|------------------|--------------------------------------------------------------------------------------------------------------------|
+| Description      | A student no longer works for the company and will be removed.                                                     |
+| Pre-condition    | The administrator is logged in and the student exists in the system.                                               |
+| Post-condition   | The student has been completely removed from the system.                                                           |
+| Actors           | Administrator                                                                                                      |
+| Normal flow      | Administrator designates the assistant to be removed Admin clicks delete button System asks for confirmation Admin confirms System removes student System sends message to student that his account has been deactivated. |
+| Alternative flow | Administrator does not confirm user creation: This is aborted and returned to the previous screen.                 |
 
 | Title                            | Change rights/info of user (admin initiated)                                      |
 |----------------------------------|-----------------------------------------------------------------------------------|
 | Description                      | Info of a student can be modified by the admin. This can also be the user's role. |
-| Preconditions                    | The administrator is logged in and the user exists in the system.                 |
-| Post conditions                  | User info updated                                                                 |
+| Pre-condition                    | The administrator is logged in and the user exists in the system.                 |
+| Post-condition                   | User info updated                                                                 |
 | Actors                           | Administrator                                                                     |
 | Normal flow                      | Trivial                                                                           |
 | Alternative flow                 | Trivial                                                                           |
@@ -57,8 +57,8 @@ All the use cases are listed here. We first list them here and you can find bene
 | Title            | Change rights/info of user (admin initiated)                                      |
 |------------------|-----------------------------------------------------------------------------------|
 | Description      | Info of a student can be modified by the admin. This can also be the user's role. |
-| Preconditions    | The administrator is logged in and the user exists in the system.                 |
-| Post conditions  | User info updated                                                                 |
+| Pre-condition    | The administrator is logged in and the user exists in the system.                 |
+| Post-condition   | User info updated                                                                 |
 | Actors           | Administrator                                                                     |
 | Normal flow      | Trivial                                                                           |
 | Alternative flow | Trivial                                                                           |
@@ -66,8 +66,8 @@ All the use cases are listed here. We first list them here and you can find bene
 | Title            | Change rights/info of user (admin initiated)                                      |
 |------------------|-----------------------------------------------------------------------------------|
 | Description      | Info of a student can be modified by the admin. This can also be the user's role. |
-| Pre-conditions   | The administrator is logged in and the user exists in the system.                 |
-| Post-conditions  | User info updated                                                                 |
+| Pre-condition    | The administrator is logged in and the user exists in the system.                 |
+| Post-condition   | User info updated                                                                 |
 | Actors           | Administrator                                                                     |
 | Normal flow      | Trivial                                                                           |
 | Alternative flow | Trivial                                                                           |
