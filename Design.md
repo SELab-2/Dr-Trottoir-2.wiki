@@ -1,19 +1,8 @@
 # Design
 
-## Style guide
+Style of the website is documented in [[styleguide]].
 
-### Guidelines
-
-- [Colors](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Colors)
-- [Typography](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Typography)
-- [Spacing](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Spacing)
-
-### Components
-- [Dialog box](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Dialog-box)
-- [Table](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Table)
-- ...
-
-## Website specific
+Designs of the different websites for different type of users are documented in:
 - [[Superstudent and Admin Website Design]]
 - [[Student Website Design]]
 - [[Syndicus Website Design]]
