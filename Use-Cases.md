@@ -1,6 +1,7 @@
 # Use cases
-## All Use cases
 All the use cases are listed here. We first list them here and you can find beneath them.
+
+## All Use cases
 
 **User Management**
 * create student/superstudent (admin) 
