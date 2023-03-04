@@ -2,12 +2,12 @@
 
 Guidelines on how to style the website and components are documented in this section.
 
-Guidelines:
+**Guidelines:**
 - [[Colors]]
 - [[Typography]]
 - [[Spacing]]
 
-Components:
+**Components:**
 - [[Dialog box]]
 - [[Table]]
 - ...
