@@ -26,3 +26,12 @@ All the use cases are listed here. We first list them here and you can find bene
 * add a building to a specific route
 
 ## Details use cases
+
+ Titel                                  | Creëer student (Admin initiated)                                                                                                                                                                                                                                                  
+----------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Beschrijving                           | Een nieuwe student moet in het systeem aangemaakt worden.                                                                                                                                                                                                                         
+ Precondities                           | De administrator is ingelogd                                                                                                                                                                                                                                                      
+ Postcondities                          | Een nieuwe student is toegevoegd                                                                                                                                                                                                                                                  
+ Actoren                                | Administrator                                                                                                                                                                                                                                                                     
+ Beschrijving van de stappen            | Administrator kiest om nieuwe gebruiker aan te maken Admin vult info in van nieuwe gebruiker Admin confirmeert aanmaken gebruiker Systeem maakt nieuwe gebruiker aan systeem zorgt voor een automatisch bericht naar de nieuwe gebruiker met een automatisch gegenereerd paswoord 
+ Beschrijving van de alternatieve flows | Administrator confirmeert het aanmaken van de gebruiker niet: Dit wordt afgebroken en teruggegaan naar het vorige scherm.
