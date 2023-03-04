@@ -52,52 +52,52 @@ All the use cases are listed here. We first list them here and you can find bene
 | Post conditions                  | User info updated                                                                 |
 | Actors                           | Administrator                                                                     |
 | Normal flow                      | Trivial                                                                           |
-| Description of alternative flows | Trivial                                                                           |
+| Alternative flow                 | Trivial                                                                           |
 
-| Title                            | Change rights/info of user (admin initiated)                                      |
-|----------------------------------|-----------------------------------------------------------------------------------|
-| Description                      | Info of a student can be modified by the admin. This can also be the user's role. |
-| Preconditions                    | The administrator is logged in and the user exists in the system.                 |
-| Post conditions                  | User info updated                                                                 |
-| Actors                           | Administrator                                                                     |
-| Normal flow                      | Trivial                                                                           |
-| Description of alternative flows | Trivial                                                                           |
+| Title            | Change rights/info of user (admin initiated)                                      |
+|------------------|-----------------------------------------------------------------------------------|
+| Description      | Info of a student can be modified by the admin. This can also be the user's role. |
+| Preconditions    | The administrator is logged in and the user exists in the system.                 |
+| Post conditions  | User info updated                                                                 |
+| Actors           | Administrator                                                                     |
+| Normal flow      | Trivial                                                                           |
+| Alternative flow | Trivial                                                                           |
 
-| Title                            | Change rights/info of user (admin initiated)                                      |
-|----------------------------------|-----------------------------------------------------------------------------------|
-| Description                      | Info of a student can be modified by the admin. This can also be the user's role. |
-| Preconditions                    | The administrator is logged in and the user exists in the system.                 |
-| Post conditions                  | User info updated                                                                 |
-| Actors                           | Administrator                                                                     |
-| Normal flow                      | Trivial                                                                           |
-| Description of alternative flows | Trivial                                                                           |
+| Title            | Change rights/info of user (admin initiated)                                      |
+|------------------|-----------------------------------------------------------------------------------|
+| Description      | Info of a student can be modified by the admin. This can also be the user's role. |
+| Pre-conditions   | The administrator is logged in and the user exists in the system.                 |
+| Post-conditions  | User info updated                                                                 |
+| Actors           | Administrator                                                                     |
+| Normal flow      | Trivial                                                                           |
+| Alternative flow | Trivial                                                                           |
 
-| Title                            | Adjust the rounds                                                              |
-|----------------------------------|--------------------------------------------------------------------------------|
-| Description                      | A round should also be customisable so that buildings can be added or removed. |
-| Preconditions                    | This round consists                                                            |
-| Post conditions                  | Custom round                                                                   |
-| Actors                           | Administrator                                                                  |
-| Normal flow                      | Trivial                                                                        |
-| Description of alternative flows | Trivial                                                                        |
+| Title            | Adjust the rounds                                                              |
+|------------------|--------------------------------------------------------------------------------|
+| Description      | A round should also be customisable so that buildings can be added or removed. |
+| Pre-condition    | This round consists                                                            |
+| Post-condition   | Custom round                                                                   |
+| Actors           | Administrator                                                                  |
+| Normal flow      | Trivial                                                                        |
+| Alternative flow | Trivial                                                                        |
 
-| Title                            | Add building to a round (admin initiated)        |
-|----------------------------------|--------------------------------------------------|
-| Description                      | A specific building is assigned to a round.      |
-| Preconditions                    | The building is already present in the database. |
-| Post conditions                  | Building has been added to the round             |
-| Actors                           | Administrator                                    |
-| Normal flow                      | Trivial                                          |
-| Description of alternative flows | Trivial                                          |
+| Title            | Add building to a round (admin initiated)        |
+|------------------|--------------------------------------------------|
+| Description      | A specific building is assigned to a round.      |
+| Pre-condition    | The building is already present in the database. |
+| Post-condition   | Building has been added to the round             |
+| Actors           | Administrator                                    |
+| Normal flow      | Trivial                                          |
+| Alternative flow | Trivial                                          |
 
-| Title                            | Add start/stop photos                                                                                                     |
-|----------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| Description                      | When the student arrives at one building, he should take some pictures. These should be added to the corresponding round. |
-| Preconditions                    | The building where the photos should be added is the currently active building                                            |
-| Post conditions                  | Photos have been added to the building in this round.                                                                     |
-| Actors                           | The student                                                                                                               |
-| Normal flow                      | Student tries to add photos in the right place System adds the photos                                                     |
-| Description of alternative flows | Photo upload fails: Photos are not uploaded and this will have to be done again                                           |
+| Title            | Add start/stop photos |
+|------------------|---------------------------------------------------------------------------------------------------------------------------|
+| Description      | When the student arrives at one building, he should take some pictures. These should be added to the corresponding round. |
+| Pre-condition    | The building where the photos should be added is the currently active building |
+| Post-condition   | Photos have been added to the building in this round.                                                                     |
+| Actors           | The student                                                                                                               |
+| Normal flow      | Student tries to add photos in the right place System adds the photos                                                     |
+| Alternative flow | Photo upload fails: Photos are not uploaded and this will have to be done again                                           |
 
 | Title                            | Add additional info to the building        |
 |----------------------------------|--------------------------------------------|
