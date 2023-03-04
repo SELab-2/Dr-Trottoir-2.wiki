@@ -42,7 +42,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | The administrator is logged in and the student exists in the system.                                                                                                                                                      |
 | Post conditions                  | The student has been completely removed from the system.                                                                                                                                                                  |
 | Actors                           | Administrator                                                                                                                                                                                                             |
-| Description of the steps         | Administrator designates the assistant to be removed Admin clicks delete button System asks for confirmation Admin confirms System removes student System sends message to student that his account has been deactivated. |
+| Normal flow                      | Administrator designates the assistant to be removed Admin clicks delete button System asks for confirmation Admin confirms System removes student System sends message to student that his account has been deactivated. |
 | Description of alternative flows | Administrator does not confirm user creation: This is aborted and returned to the previous screen.                                                                                                                        |
 
 | Title                            | Change rights/info of user (admin initiated)                                      |
@@ -51,7 +51,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | The administrator is logged in and the user exists in the system.                 |
 | Post conditions                  | User info updated                                                                 |
 | Actors                           | Administrator                                                                     |
-| Description of the steps         | Trivial                                                                           |
+| Normal flow                      | Trivial                                                                           |
 | Description of alternative flows | Trivial                                                                           |
 
 | Title                            | Change rights/info of user (admin initiated)                                      |
@@ -60,7 +60,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | The administrator is logged in and the user exists in the system.                 |
 | Post conditions                  | User info updated                                                                 |
 | Actors                           | Administrator                                                                     |
-| Description of the steps         | Trivial                                                                           |
+| Normal flow                      | Trivial                                                                           |
 | Description of alternative flows | Trivial                                                                           |
 
 | Title                            | Change rights/info of user (admin initiated)                                      |
@@ -69,7 +69,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | The administrator is logged in and the user exists in the system.                 |
 | Post conditions                  | User info updated                                                                 |
 | Actors                           | Administrator                                                                     |
-| Description of the steps         | Trivial                                                                           |
+| Normal flow                      | Trivial                                                                           |
 | Description of alternative flows | Trivial                                                                           |
 
 | Title                            | Adjust the rounds                                                              |
@@ -78,7 +78,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | This round consists                                                            |
 | Post conditions                  | Custom round                                                                   |
 | Actors                           | Administrator                                                                  |
-| Description of the steps         | Trivial                                                                        |
+| Normal flow                      | Trivial                                                                        |
 | Description of alternative flows | Trivial                                                                        |
 
 | Title                            | Add building to a round (admin initiated)        |
@@ -87,7 +87,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | The building is already present in the database. |
 | Post conditions                  | Building has been added to the round             |
 | Actors                           | Administrator                                    |
-| Description of the steps         | Trivial                                          |
+| Normal flow                      | Trivial                                          |
 | Description of alternative flows | Trivial                                          |
 
 | Title                            | Add start/stop photos                                                                                                     |
@@ -96,7 +96,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | The building where the photos should be added is the currently active building                                            |
 | Post conditions                  | Photos have been added to the building in this round.                                                                     |
 | Actors                           | The student                                                                                                               |
-| Description of the steps         | Student tries to add photos in the right place System adds the photos                                                     |
+| Normal flow                      | Student tries to add photos in the right place System adds the photos                                                     |
 | Description of alternative flows | Photo upload fails: Photos are not uploaded and this will have to be done again                                           |
 
 | Title                            | Add additional info to the building        |
@@ -105,7 +105,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | Idem photos                                |
 | Post conditions                  | Idem photos                                |
 | Actors                           | Idem photos                                |
-| Description of the steps         | Idem photos                                |
+| Normal flow                      | Idem photos                                |
 | Description of alternative flows | Idem photos                                |
 
 | Title                            | Add building (admin initiated)                                                                                 |
@@ -114,7 +114,7 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | The building is not yet in the database                                                                        |
 | Post conditions                  | The building has been added to the database                                                                    |
 | Actors                           | The administrator                                                                                              |
-| Description of the steps         | Form for building is completed by administrator Form is proposed to system to add System adds the building     |
+| Normal flow                      | Form for building is completed by administrator Form is proposed to system to add System adds the building     |
 | Description of alternative flows | The form is filled in incorrectly and returns an error: Return to the fill-in page of the form half-completed. |
 
 | Title                            | Delete building (admin initiated)                                                                                                        |
@@ -123,5 +123,5 @@ All the use cases are listed here. We first list them here and you can find bene
 | Preconditions                    | Building must be present in the database                                                                                                 |
 | Post conditions                  | Building is no longer in the database                                                                                                    |
 | Actors                           | Administrator                                                                                                                            |
-| Description of the steps         | Administrator tries to remove building Administrator must confirm if he really wants to remove this building System removes the building |
+| Normal flow                      | Administrator tries to remove building Administrator must confirm if he really wants to remove this building System removes the building |
 | Description of alternative flows | Administrator does not confirm. Return to the previous page                                                                              |
