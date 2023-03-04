@@ -90,38 +90,38 @@ All the use cases are listed here. We first list them here and you can find bene
 | Normal flow      | Trivial                                          |
 | Alternative flow | Trivial                                          |
 
-| Title            | Add start/stop photos |
-|------------------|---------------------------------------------------------------------------------------------------------------------------|
+| Title            | Add start/stop photos                                                           |
+|------------------|---------------------------------------------------------------------------------|
 | Description      | When the student arrives at one building, he should take some pictures. These should be added to the corresponding round. |
-| Pre-condition    | The building where the photos should be added is the currently active building |
-| Post-condition   | Photos have been added to the building in this round.                                                                     |
-| Actors           | The student                                                                                                               |
-| Normal flow      | Student tries to add photos in the right place System adds the photos                                                     |
-| Alternative flow | Photo upload fails: Photos are not uploaded and this will have to be done again                                           |
+| Pre-condition    | The building where the photos should be added is the currently active building  |
+| Post-condition   | Photos have been added to the building in this round.                           |
+| Actors           | The student                                                                     |
+| Normal flow      | Student tries to add photos in the right place System adds the photos           |
+| Alternative flow | Photo upload fails: Photos are not uploaded and this will have to be done again |
 
-| Title                            | Add additional info to the building        |
-|----------------------------------|--------------------------------------------|
-| Description                      | Additional info can be added to a building |
-| Preconditions                    | Idem photos                                |
-| Post conditions                  | Idem photos                                |
-| Actors                           | Idem photos                                |
-| Normal flow                      | Idem photos                                |
-| Description of alternative flows | Idem photos                                |
+| Title            | Add additional info to the building        |
+|------------------|--------------------------------------------|
+| Description      | Additional info can be added to a building |
+| Pre-condition    | Idem photos                                |
+| Post-condition   | Idem photos                                |
+| Actors           | Idem photos                                |
+| Normal flow      | Idem photos                                |
+| Alternative flow | Idem photos                                |
 
-| Title                            | Add building (admin initiated)                                                                                 |
-|----------------------------------|----------------------------------------------------------------------------------------------------------------|
-| Description                      | A new building is added in the database                                                                        |
-| Preconditions                    | The building is not yet in the database                                                                        |
-| Post conditions                  | The building has been added to the database                                                                    |
-| Actors                           | The administrator                                                                                              |
-| Normal flow                      | Form for building is completed by administrator Form is proposed to system to add System adds the building     |
-| Description of alternative flows | The form is filled in incorrectly and returns an error: Return to the fill-in page of the form half-completed. |
+| Title            | Add building (admin initiated)                                                                                 |
+|------------------|----------------------------------------------------------------------------------------------------------------|
+| Description      | A new building is added in the database                                                                        |
+| Preconditions    | The building is not yet in the database                                                                        |
+| Post conditions  | The building has been added to the database                                                                    |
+| Actors           | The administrator                                                                                              |
+| Normal flow      | Form for building is completed by administrator Form is proposed to system to add System adds the building     |
+| Alternative flow | The form is filled in incorrectly and returns an error: Return to the fill-in page of the form half-completed. |
 
-| Title                            | Delete building (admin initiated)                                                                                                        |
-|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| Description                      | A building that is no longer used is removed.                                                                                            |
-| Preconditions                    | Building must be present in the database                                                                                                 |
-| Post conditions                  | Building is no longer in the database                                                                                                    |
-| Actors                           | Administrator                                                                                                                            |
-| Normal flow                      | Administrator tries to remove building Administrator must confirm if he really wants to remove this building System removes the building |
-| Description of alternative flows | Administrator does not confirm. Return to the previous page                                                                              |
+| Title            | Delete building (admin initiated)                                                                                   |
+|------------------|---------------------------------------------------------------------------------------------------------------------|
+| Description      | A building that is no longer used is removed.                                                                       |
+| Pre-condition    | Building must be present in the database                                                                            |
+| Post-condition   | Building is no longer in the database                                                                               |
+| Actors           | Administrator                                                                                                       |
+| Normal flow      | Administrator tries to remove building Administrator must confirm if he really wants to remove this building System removes the building |
+| Alternative flow | Administrator does not confirm. Return to the previous page                                                         |
