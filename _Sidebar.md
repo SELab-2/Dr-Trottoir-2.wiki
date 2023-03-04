@@ -1,7 +1,7 @@
 # Design
 
 **General**
-- [[styleguide]].
+- [[styleguide]]
 
 **Website specific**
 - [[Superstudent and Admin Website Design]]
