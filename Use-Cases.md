@@ -34,8 +34,7 @@ DRAFT, To be translated
  Precondities                           | De administrator is ingelogd                                                                                                                                                                                                                                                      
  Postcondities                          | Een nieuwe student is toegevoegd                                                                                                                                                                                                                                                  
  Actoren                                | Administrator                                                                                                                                                                                                                                                                     
- Beschrijving van de stappen            | 
-1. Administrator kiest om nieuwe gebruiker aan te maken 
+ Beschrijving van de stappen            | 1. Administrator kiest om nieuwe gebruiker aan te maken 
 2. Admin vult info in van nieuwe gebruiker 
 3. Admin confirmeert aanmaken gebruiker 
 4. Systeem maakt nieuwe gebruiker aan 
