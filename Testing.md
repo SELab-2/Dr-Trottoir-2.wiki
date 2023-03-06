@@ -23,4 +23,4 @@ When all tests succeed, the coverage of the tests will also be showen in stdout.
 
 Some usefull links:
 * [django documentation](https://docs.djangoproject.com/en/4.1/topics/testing/)
-* [mdn docs](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing)
+* [mdn documentation](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing)
