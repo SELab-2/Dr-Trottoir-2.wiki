@@ -19,7 +19,7 @@ Because we work with docker, the tests needs to run in the docker. This can be d
 4. Run a single test:
     `docker exec -it DrTrottoir-be python manage.py test drtrottoir.tests.<TESTFILE>:<TESTCLASS>.<TESTMETHOD>`
 
-When all tests succeed, the coverage of the tests will also be showen in stdout. The coverage will be calculated for all the files in the 'Dr-Trottoir-2/drtrottoir` directory. This can be edited in `manage.py`and it is also possible to omit some files there.
+When all tests succeed, the coverage of the tests will also be showen in stdout. The coverage will be calculated for all the files in the `Dr-Trottoir-2/drtrottoir` directory. This can be edited in `manage.py`and it is also possible to omit some files there.
 
 Documentation about unittest:
 * [django docs](https://docs.djangoproject.com/en/4.1/topics/testing/)
