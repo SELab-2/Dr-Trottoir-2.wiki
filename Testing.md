@@ -18,7 +18,7 @@ ideally it will also be possible in the future to run these tests in the docker 
 
 
 Some usefull links:
-[Next.js about testing](https://nextjs.org/docs/testing)
+- [Next.js about testing](https://nextjs.org/docs/testing)
 
 # Backend
 Backend unit/integration test are done with the unittest framework.
