@@ -1,12 +1,28 @@
 # Frontend
-Testing with Next.JS:
-https://nextjs.org/docs/testing
+We use 2 testing frameworks to test the frontend.
+1. For unit testing, we use Jest.
+2. For component and e2e testing, we can use cypress.
 
-Framework TBA
+To run the Jest tests, you can run following command:
+- `docker exec -it DrTrottoir-fe npm run test`
+
+The cypress tests are not yet possible to run in the docker due to some issues/errors. These tests can be ran locally (if they don't need the backend) with follow commands:
+- `npm run cypress`
+- `npm run e2e`
+- `npm run e2e:headless`
+- `npm run component`
+- `npm run component:headless`
+
+ideally it will also be possible in the future to run these tests in the docker with the following command:
+`docker exec -it DrTrottoir-fe <npm command>`
+
+
+Some usefull links:
+[Next.js about testing](https://nextjs.org/docs/testing)
 
 # Backend
 Backend unit/integration test are done with the unittest framework.
-Because we work with docker, the tests needs to run in the docker. This can be done with following commands.
+Because we work with docker, the tests needs to run in the docker. This can be done with following commands. It is of course necessary to first start the docker environment before running these commands.
 1. Run all tests:
     `docker exec -it DrTrottoir-be python manage.py test`
 
