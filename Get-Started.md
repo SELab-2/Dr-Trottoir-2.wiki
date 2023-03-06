@@ -15,7 +15,7 @@ This will do the following things:
 - Init and start the postgres database
 - Start Next.js in development mode
 - Make any migrations
-- Create a superuser with login `admin` and password `admin`
+- Create a superuser with login `admin@admin.com` and password `admin`
 - Automatically update if any changes are made to the code
 
 # Starting Deployment
