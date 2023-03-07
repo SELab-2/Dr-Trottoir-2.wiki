@@ -6,291 +6,293 @@ https://miro.com/app/board/uXjVPg7IgSc=/?share_link_id=718216349886
 ## Buildings
 
 ### GET `/building/{buildingID}`
-Get building info
-#### Params:
+Get building info  
+  
+**Params:**  
 `auth` Authorization token  
 
-#### Returns:  
+**Returns:**  
 Building with given buildingID
 
 ***
 
 ### GET `/building/{buildingID}/owners`
-Get owners of building
-#### Params:
+Get owners of building  
+  
+**Params:**  
 `auth` Authorization token  
 
-#### Returns:   
+**Returns:**     
 List with all owners of building with given buildingID
 
 ***
 
 ### POST `/building`
-Add new building
-
-#### Params:
+Add new building  
+  
+**Params:**  
 `auth` Authorization token  
 `todo` building info
-
-#### Returns:   
-
+  
+**Returns:**     
 
 ***
 
 ### PUT `/building/{buildingID}`
-Update building information
+Update building information  
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### PUT `/building/{buildingID}/owner/{userID}`
 Add user as owner
+  
+**Params:**  
 
-#### Params:
+**Returns:**  
 
-#### Returns:
 
 *** 
 
 ### DELETE `/building/{buildingID}`  
 Delete building
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### DELETE `/building/{buildingID}/owner/{userID}`  
 Delete user as owner
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 
 ## User
 
 ### GET `/user/{userID}` 
 Return user information by id
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### GET `/user`  
 Return user information by auth token
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 
 ### GET `/user/buildings`  
 Return all owned buildings
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### POST `/user/auth`  
 Log in
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### POST `/user`  
 Add new user
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### PUT `/user/{userID}`  
 Update user information
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### DELETE `/user/{userID}`  
 Delete user
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 
 ## Tour
 
 ### GET `/tour/{tourID}`  
 Return tour by id
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### GET `/tour/{tourID}/buildings`  
 Return buildings in tour (in order)
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### POST `/tour`  
 Add a new tour
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### POST `/tour/{tourID}`  
 Add new tour version of existing tour
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### PUT `/tour/{tourID}`  
 Update tour information
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### DELETE `/tour/{tourID}`  
 Delete tour (and all previous versions?)
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 
 ## Schedule
 
 ### GET `/schedule/{scheduleID}`  
 Return schedule by id
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### GET `/schedule`  
 Return schedule for logged in user
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### POST `/tour/{tourID}/schedule`  
 Add new schedule to tour
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### PUT `/schedule/{scheduleID}`  
 Update schedule information
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### DELETE `/schedule/{scheduleID}`  
 Delete Schedule
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 
 ## Visit
 
 ### GET `/visit/{visitID}`  
 Return visit by id
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### GET `/visit/{visitID}/photos`  
 Return images linked to visit
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### POST `/building/{buildingID}/visit`  
 Add new visit to building with id
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### POST `/visit/{visitID}/photo`  
 Add new image to visit
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### PUT `/visit/{visitID}`  
 Update visit information
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### DELETE `/visit/{visitID}`  
 Delete visit
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
@@ -299,26 +301,26 @@ Delete visit
 
 ### GET `/photo/{photoID}`  
 Return photo by id﻿
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### PUT `/photo/{photoID}`  
 Update image information
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
 *** 
 
 ### DELETE `/photo/{photoID}`  
 Delete image
+  
+**Params:**  
 
-#### Params:
-
-#### Returns:
+**Returns:**  
 
