@@ -41,5 +41,5 @@ Some usefull links:
 * [django documentation](https://docs.djangoproject.com/en/4.1/topics/testing/)
 * [mdn documentation](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing)
 
-It is possible to use the data in fixtures in testing:
+It is possible to use the data in fixtures in your test, more info in the django documentation:
 - https://docs.djangoproject.com/en/4.1/topics/testing/tools/#django.test.TransactionTestCase.fixtures
