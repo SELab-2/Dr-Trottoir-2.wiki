@@ -40,3 +40,6 @@ When all tests succeed, the coverage of the tests will also be showen in stdout.
 Some usefull links:
 * [django documentation](https://docs.djangoproject.com/en/4.1/topics/testing/)
 * [mdn documentation](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Testing)
+
+It is possible to use the data in fixtures in testing:
+- https://docs.djangoproject.com/en/4.1/topics/testing/tools/#django.test.TransactionTestCase.fixtures
