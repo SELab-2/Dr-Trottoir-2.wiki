@@ -1,4 +1,6 @@
 # Frontend
+
+## Framework
 We use 2 testing frameworks to test the frontend.
 1. For unit testing, we use Jest.
 2. For component and e2e testing, we can use cypress.
@@ -21,6 +23,8 @@ Some usefull links:
 - [Next.js about testing](https://nextjs.org/docs/testing)
 
 # Backend
+
+## Framework
 Backend unit/integration test are done with the unittest framework.
 Because we work with docker, the tests needs to run in the docker. This can be done with following commands. It is of course necessary to first start the docker environment before running these commands.
 1. Run all tests:
@@ -43,3 +47,5 @@ Some usefull links:
 
 It is possible to use the data in fixtures in your test, more info in the django documentation:
 - https://docs.djangoproject.com/en/4.1/topics/testing/tools/#django.test.TransactionTestCase.fixtures
+
+## Dummy data
