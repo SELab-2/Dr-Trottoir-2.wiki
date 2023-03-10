@@ -163,9 +163,11 @@ Return buildings in tour (in order)
 Add a new tour
   
 **Params:**  
+`name`: name of the tour
+`region`: id of the region
 
 **Returns:**  
-
+`id`: id of the tour
 *** 
 
 ### POST `/tour/{tourID}`  
