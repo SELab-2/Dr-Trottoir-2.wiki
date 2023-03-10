@@ -163,7 +163,7 @@ Return buildings in tour (in order)
 Add a new tour
   
 **Params:**  
-`name` Name of the tour
+`name` Name of the tour,
 `region` ID of the region
 
 **Returns:**  
