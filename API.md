@@ -147,7 +147,7 @@ Return tour by id
 **Params:**  
 
 **Returns:**  
-
+Returns the tour from the giving tourID.
 *** 
 
 ### GET `/tour/{tourID}/buildings`  
