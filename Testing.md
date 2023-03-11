@@ -46,7 +46,7 @@ We use 2 testing frameworks to test the frontend.
 2. For component and e2e testing, we can use cypress.
 
 To run the Jest tests, you can run following command:
-- `docker exec -it DrTrottoir-fe npm run test`
+- `docker exec -it DrTrottoir-fe npm run jest`
 
 The cypress tests are not yet possible to run in the docker due to some issues/errors. These tests can be ran locally (if they don't need the backend) with follow commands:
 - `npm run cypress`
