@@ -167,7 +167,7 @@ Add a new tour
 `region` ID of the region
 
 **Returns:**  
-`id` ID of the tour
+`id` ID of the new tour
 *** 
 
 ### POST `/tour/{tourID}`  
@@ -176,7 +176,7 @@ Add new tour version of existing tour
 **Params:**  
 
 **Returns:**  
-
+`id` ID of the new tour
 *** 
 
 ### PUT `/tour/{tourID}`  
