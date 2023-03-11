@@ -170,10 +170,11 @@ Add a new tour
 `id` ID of the new tour
 *** 
 
-### POST `/tour/{tourID}`  
+### POST `/tour`  
 Add new tour version of existing tour
   
 **Params:**  
+`id` ID of the tour to duplicate
 
 **Returns:**  
 `id` ID of the new tour
