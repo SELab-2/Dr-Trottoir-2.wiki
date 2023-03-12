@@ -3,13 +3,15 @@ All endpoints are under the `/api` url.
 Miro with all API Endpoints:  
 https://miro.com/app/board/uXjVPg7IgSc=/?share_link_id=718216349886 
 
+Authentication is passed as a header `Authentication: bearer {token}`.
+Frontend handled dit.
+
 ## Buildings
 
 ### GET `/building/{buildingID}`
 Get building info  
   
 **Params:**  
-`auth` Authorization token  
 
 **Returns:**  
 Building with given buildingID
@@ -20,7 +22,6 @@ Building with given buildingID
 Get owners of building  
   
 **Params:**  
-`auth` Authorization token  
 
 **Returns:**     
 List with all owners of building with given buildingID
@@ -31,7 +32,6 @@ List with all owners of building with given buildingID
 Add new building  
   
 **Params:**  
-`auth` Authorization token  
 `todo` building info
   
 **Returns:**     
