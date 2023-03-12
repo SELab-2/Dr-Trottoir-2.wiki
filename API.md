@@ -155,7 +155,7 @@ Return buildings in tour (in order)
 **Params:**  
 
 **Returns:**  
-
+`buildings` List of building that are in the given tour
 *** 
 
 ### POST `/tour`  
@@ -183,18 +183,18 @@ Add new tour version of existing tour
 Update tour information
   
 **Params:**  
-
+Default as in Django Rest API
 **Returns:**  
-
+Default as in Django Rest API
 *** 
 
 ### DELETE `/tour/{tourID}`  
 Delete tour (and all previous versions?)
   
 **Params:**  
-
+Default as in Django Rest API
 **Returns:**  
-
+Default as in Django Rest API
 
 ## Schedule
 
