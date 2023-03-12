@@ -4,7 +4,6 @@ Miro with all API Endpoints:
 https://miro.com/app/board/uXjVPg7IgSc=/?share_link_id=718216349886 
 
 Authentication is passed as a header `Authentication: bearer {token}`.
-Frontend handled dit.
 
 ## Buildings
 
