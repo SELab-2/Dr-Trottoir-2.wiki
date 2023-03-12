@@ -8,6 +8,5 @@ Guidelines on how to style the website and components are documented in this sec
 - [[Spacing]]
 
 **Components:**
-- [[Dialog box]]
-- [[Table]]
-- ...
+
+- [[Components]]
