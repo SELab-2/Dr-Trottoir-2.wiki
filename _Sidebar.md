@@ -1,1 +1,1 @@
-The API can be viewed by surfing to `/api/docs/`. It was made with swagger.
+.
