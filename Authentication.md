@@ -1,4 +1,14 @@
-# Frontend: Authentication
+# Backend
+For the backend we use two authentication methods.
+
+### Session authentication
+This is only used for internal things such as the admin panel and the API docs. This should never be used from the frontend.
+
+### [JWT](https://jwt.io/) Token authentication
+This is the authentication for all API requests from the frontend.
+
+
+# Frontend
 
 As suggested by the official [NextJS documentation on authentication](https://nextjs.org/docs/authentication), we are using next-auth for authentication.
 
