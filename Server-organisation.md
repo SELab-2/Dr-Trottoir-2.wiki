@@ -6,7 +6,10 @@ The account provided by the course organisers (`selab2`) was only used to set up
 ### Installed packages
 (At least) The following packages were installed on the UGent server:
 - docker, using apt
-- docker-compose, manually (through [this process](https://stackoverflow.com/a/60089968))
+- docker-compose, manually (through [this process](https://stackoverflow.com/a/60089968)):
+  - `sudo curl -L "https://github.com/docker/compose/releases/download/v2.16.0/docker-compose-linux-x86_64" -o /usr/local/bin/docker-compose`
+  - `sudo chmod +x /usr/local/bin/docker-compose`
+  - `sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose`
 - certbot, using snap
 - git
 
@@ -31,6 +34,18 @@ A new file `/etc/docker/daemon.json` was created with the following content:
 ### Certbot
 was used to setup https. It automatically renews our certificates, but needs the folder `srv/Dr-Trottoir-2/certbot-webroot` to do so. Removing that folder will stop the automatic renewal.
 The certbot certificates are located at `/etc/letsencrypt/live/...`. Docker provides these to NGINX.
+
+### Running the server
+The command to start the application on the server is
+`docker-compose -f docker-compose.prod.yml up -d --build`
+Then, to configure django:
+- `docker exec -it DrTrottoir-be python manage.py migrate`
+- `docker exec -it DrTrottoir-be python manage.py collectstatic`
+Initialize the db with dummy data and a superuser:
+- `docker exec -it DrTrottoir-be python manage.py loaddata fixtures/prod_init_data.json`
+- `docker exec -it DrTrottoir-be python manage.py createsuperuser`
+
+When trying to diagnose django, this is helpful: https://stackoverflow.com/questions/15128135/setting-debug-false-causes-500-error
 
 ### Orphans
 Docker-compose somehow always 'loses' the NGINX container.
