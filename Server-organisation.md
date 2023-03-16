@@ -53,3 +53,28 @@ Docker-compose somehow always 'loses' the NGINX container.
 So, when bringing the containers down or restarting them, always use `--remove-orphans` with the `docker-compose` command.
 `docker-compose down --remove-orphans` or
 `docker-compose down -v --remove-orphans`
+
+### .env files
+The production environment requires two more .env files, described below:
+
+.env.prod
+```
+DEBUG=0
+SECRET_KEY=<chosen secret key>
+DJANGO_ALLOWED_HOSTS="localhost 127.0.0.1 [::1] <url of server>"
+SQL_ENGINE=django.db.backends.postgresql
+SQL_DATABASE=<chosen db name>
+SQL_USER=<chosen db username>
+SQL_PASSWORD=<chosen db password>
+SQL_HOST=db
+SQL_PORT=5432
+DATABASE=postgres
+```
+
+.env.prod.db
+```
+POSTGRES_USER=<chosen db username>
+POSTGRES_PASSWORD=<chosen db password>
+POSTGRES_DB=<chosen db name>
+```
+
