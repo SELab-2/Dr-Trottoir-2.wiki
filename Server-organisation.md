@@ -51,3 +51,5 @@ When trying to diagnose django, this is helpful: https://stackoverflow.com/quest
 ### Orphans
 Docker-compose somehow always 'loses' the NGINX container.
 So, when bringing the containers down or restarting them, always use `--remove-orphans` with the `docker-compose` command.
+`docker-compose down --remove-orphans` or
+`docker-compose down -v --remove-orphans`
