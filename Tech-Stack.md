@@ -1,6 +1,8 @@
 # Tech Stack
 ## Frontend
 - Next (13)
-- Tailwind CSS
+  - Tailwind CSS
 ## Backend
 - Django
+  - Django Rest Framework
+- Postgres
