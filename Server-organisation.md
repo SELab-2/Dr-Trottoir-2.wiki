@@ -41,6 +41,7 @@ The command to start the application on the server is
 Then, to configure django:
 - `docker exec -it DrTrottoir-be python manage.py migrate`
 - `docker exec -it DrTrottoir-be python manage.py collectstatic`
+
 Initialize the db with dummy data and a superuser:
 - `docker exec -it DrTrottoir-be python manage.py loaddata fixtures/prod_init_data.json`
 - `docker exec -it DrTrottoir-be python manage.py createsuperuser`
