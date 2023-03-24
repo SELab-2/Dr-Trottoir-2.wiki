@@ -7,7 +7,6 @@
 - [Testing](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Testing)
 - [Docker](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Docker)
 ### UI/UX
-- [Design](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Design)
 - [Use Cases](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Use-Cases)
 ### Frontend
 - [[Authentication]]
