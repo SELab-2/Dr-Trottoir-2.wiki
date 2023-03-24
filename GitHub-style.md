@@ -9,7 +9,7 @@ Examples:
 - :sparkles: add photo page
 
 # Branch names
-- start with branch number
+- start with issue number
 - use `-` as spaces
 - not to long
 
