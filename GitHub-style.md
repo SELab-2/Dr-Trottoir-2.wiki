@@ -20,6 +20,7 @@ Examples:
 # PR names
 - start with a [gitmoji](https://gitmoji.dev/)
 - Can be a bit longer
+- Include reference to the closed issues in your PR description
 
 Examples:
 - :bug: fixes broken fixtures 
