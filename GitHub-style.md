@@ -2,7 +2,7 @@
 - Don't make to many commits
 - start with a [gitmoji](https://gitmoji.dev/)
 - Under 50 characters
-- end with issue
+- end with issue number
 
 Examples:
 - :bug: fix broken fixtures #112
