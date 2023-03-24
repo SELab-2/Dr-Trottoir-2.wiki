@@ -2,11 +2,12 @@
 - Don't make to many commits
 - start with a [gitmoji](https://gitmoji.dev/)
 - Under 50 characters
+- end with issue
 
 Examples:
-- :bug: fix broken fixtures 
-- :lipstick: restyle navbar
-- :sparkles: add photo page
+- :bug: fix broken fixtures #112
+- :lipstick: restyle navbar #67
+- :sparkles: add photo page #11
 
 # Branch names
 - start with issue number
