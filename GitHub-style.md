@@ -1,5 +1,5 @@
 # Commit messages
-- Don't make to many commits
+- Don't make too many commits
 - start with a [gitmoji](https://gitmoji.dev/)
 - Under 50 characters
 - end with issue number
@@ -12,7 +12,7 @@ Examples:
 # Branch names
 - start with issue number
 - use `-` as spaces
-- not to long
+- not too long
 
 Examples:
 - 52-fix-fixtures 
