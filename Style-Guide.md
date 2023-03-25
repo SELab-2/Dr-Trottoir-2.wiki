@@ -33,7 +33,7 @@ Foreground colors:
 
 `#585936` Accent
 
-![#377DFF](https://placehold.it/150x40/00B0F0/FFFFFF?text=377DFF) Informative color: `SELECTED`
+![#377DFF](https://placehold.co/15x15/f03c15/f03c15.png) `#377DFF` Informative color: `SELECTED`
 `#8250DF` Informative color: `DONE`
 `#2DA44C` Informative color: `GOOD`
 `#D29922` Informative color: `MEH`
