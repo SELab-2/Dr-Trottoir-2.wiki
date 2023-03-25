@@ -33,11 +33,11 @@ Foreground colors:
 
 `#585936` Accent
 
-![#377DFF](https://placehold.co/15x15/f03c15/f03c15.png) `#377DFF` Informative color: `SELECTED`
-`#8250DF` Informative color: `DONE`
-`#2DA44C` Informative color: `GOOD`
-`#D29922` Informative color: `MEH`
-`#CF222E` Informative color: `BAD`
+![#377DFF](https://placehold.co/15x15/f03c15/377DFF.png) `#377DFF` Informative color: `SELECTED`
+![#D7E5FF](https://placehold.co/15x15/f03c15/D7E5FF.png) `#8250DF` Informative color: `DONE`
+![#D6CCED](https://placehold.co/15x15/f03c15/D6CCED.png) `#2DA44C` Informative color: `GOOD`
+![#FFDCCC](https://placehold.co/15x15/f03c15/FFDCCC.png) `#D29922` Informative color: `MEH`
+![#FFD4DF](https://placehold.co/15x15/f03c15/FFD4DF.png) `#CF222E` Informative color: `BAD`
 
 
 **Fonts**
