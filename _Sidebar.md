@@ -11,6 +11,7 @@
 - [Use Cases](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Use-Cases)
 - [Style Guide](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Style-Guide)
 - [[Admin mockups]]
+- [[Student Website Design]]
 ### Frontend
 - [[Authentication]]
 - [[Services]]
