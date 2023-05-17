@@ -1,7 +1,35 @@
-This page explains how to get started with this project.
+This page explains how to get started with the development version of this project.
 All development and deployment will use [docker compose](https://docs.docker.com/compose/).
+For setting up the server environment, check out [Server setup](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Server-setup).
 
 # Starting Development
+
+### Add the required env files
+Change out the values in <> by your own.
+
+In the project root directory, add the following file, called `.env.dev`
+```
+DEBUG=1
+SECRET_KEY=<any secret key string>
+DJANGO_ALLOWED_HOSTS='localhost 127.0.0.1 [::1] django'
+SQL_ENGINE=django.db.backends.postgresql
+SQL_DATABASE=<any database name>
+SQL_USER=<any username>
+SQL_PASSWORD=<any chosen password>
+SQL_HOST=db
+SQL_PORT=<any port number between 1024 and 65535>
+DATABASE=postgres
+DJANGO_SUPERUSER_PASSWORD=<any password, used for django admin panel>
+DJANGO_SUPERUSER_EMAIL=<any email, used for django admin panel>
+```
+
+In the frontend directory, add the following file, called `.env.local`
+```
+NEXTAUTH_URL_INTERNAL=http://next:3000/next/auth
+NEXTAUTH_SECRET=<any secret key string>
+NEXT_PUBLIC_GOOGLE_API=<a key for the google maps embed API>
+NEXT_PUBLIC_API_URL=http://localhost:8000/api/
+```
 
 ### Start and build docker containers
 
