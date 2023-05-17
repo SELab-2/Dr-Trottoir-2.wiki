@@ -1,7 +1,7 @@
 ### General
 - [Home](https://github.com/SELab-2/Dr-Trottoir-2/wiki)
 - [Get Started](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Get-Started)
-- [Server setup](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Server-setup)
+- [Server setup](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Server-deployment)
 - [GitHub style ](https://github.com/SELab-2/Dr-Trottoir-2/wiki/GitHub-style)
 ### Technology
 - [Tech Stack](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Tech-Stack)
