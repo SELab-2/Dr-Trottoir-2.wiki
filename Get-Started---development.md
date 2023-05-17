@@ -3,8 +3,6 @@ All development and deployment will use [docker compose](https://docs.docker.com
 
 For setting up the server environment, check out [Server setup](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Server-setup).
 
-# Starting Development
-
 ### 1. Add the required env files
 Change out the values in <> by your own.
 
@@ -46,29 +44,3 @@ This will do the following things:
 - Make any migrations
 - Create a superuser with login `admin@admin.com` and password `admin`
 - Automatically update if any changes are made to the code
-
-# Starting Deployment
-
-### Start and build docker containers
-
-- Navigate to the project root
-- Run `docker-compose -f docker-compose.prod.yml up -d --build`
-
-Surf to `localhost` and `localhost/admin` to check if everything is working.
-
-This will do the following things:
-- Start gunicorn to host the deployed version of the django project
-- Build and start the next.js server (this hosts it's own static files)
-- Init and start the postgres database
-- Start nginx
-
-You will still need to manually do the following things:
-- Make superusers `python manage.py createsuperuser`
-- Make migrations `python manage.py migrate`
-- Collect the Django static files `python manage.py collectstatic`
-
-# Shuting down containers
-
-`docker-compose down` to stop all containers.
-
-`docker-compose down -v` to stopall containers and clear the database.
