@@ -1,5 +1,6 @@
 This page explains how to get started with the development version of this project.
 All development and deployment will use [docker compose](https://docs.docker.com/compose/).
+
 For setting up the server environment, check out [Server setup](https://github.com/SELab-2/Dr-Trottoir-2/wiki/Server-setup).
 
 # Starting Development
