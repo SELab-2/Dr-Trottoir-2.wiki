@@ -13,10 +13,6 @@ The account provided by the course organisers (`selab2`) was only used to set up
 - certbot, using snap
 - git
 
-### Dr. Trottoir project files
-are located in `/srv/Dr-Trottoir-2/`
-The git repo was cloned using Jaspers GitHub account.
-
 ### Docker IP range
 The default IP range used internally by docker is the same as the Eduroam IP range, causing conflicts.
 The docker IP range on the UGent server was changed following [this answer](https://serverfault.com/a/942176).
@@ -36,8 +32,15 @@ was used to setup https. It automatically renews our certificates, but needs the
 The certbot certificates are located at `/etc/letsencrypt/live/...`. Docker provides these to NGINX.
 
 ### Running the server
-The command to start the application on the server is
-`docker-compose -f docker-compose.prod.yml up -d --build`
+To start the server: Navigate to the project root, then run `docker-compose -f docker-compose.prod.yml up -d --build`.
+Surf to `localhost` and `localhost/admin` to check if everything is working.
+
+This will do the following things:
+- Start gunicorn to host the deployed version of the django project
+- Build and start the next.js server (this hosts it's own static files)
+- Init and start the postgres database
+- Start nginx
+
 Then, to configure django:
 - `docker exec -it DrTrottoir-be python manage.py migrate`
 - `docker exec -it DrTrottoir-be python manage.py collectstatic`
@@ -55,7 +58,7 @@ So, when bringing the containers down or restarting them, always use `--remove-o
 `docker-compose down -v --remove-orphans`
 
 ### .env files
-The production environment requires two more .env files, described below:
+The production environment requires three more .env files, described below:
 
 .env.prod
 ```
@@ -76,5 +79,15 @@ DATABASE=postgres
 POSTGRES_USER=<chosen db username>
 POSTGRES_PASSWORD=<chosen db password>
 POSTGRES_DB=<chosen db name>
+```
+
+frontend/.env.local
+
+```
+NEXTAUTH_URL=<address of the next auth, such as: https://your-domain.com/next/auth>
+NEXTAUTH_URL_INTERNAL=http://next:3000/next/auth
+NEXTAUTH_SECRET=<any secret key string>
+NEXT_PUBLIC_GOOGLE_API=<a key for the google maps embed API>
+NEXT_PUBLIC_API_URL=http://localhost:8000/api/
 ```
 
