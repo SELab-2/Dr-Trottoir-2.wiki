@@ -4,7 +4,7 @@ For setting up the server environment, check out [Server setup](https://github.c
 
 # Starting Development
 
-### Add the required env files
+### 1. Add the required env files
 Change out the values in <> by your own.
 
 In the project root directory, add the following file, called `.env.dev`
@@ -31,7 +31,7 @@ NEXT_PUBLIC_GOOGLE_API=<a key for the google maps embed API>
 NEXT_PUBLIC_API_URL=http://localhost:8000/api/
 ```
 
-### Start and build docker containers
+### 2. Start and build docker containers
 
 - Navigate to the project root
 - Run `docker-compose up -d --build`
