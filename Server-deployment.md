@@ -1,4 +1,4 @@
-# Organisation of the software on the UGent server
+# Setting up the server environment
 
 ### Accounts
 The account provided by the course organisers (`selab2`) was only used to set up a user account for Jasper (`jasper`). Mainly so I can use my own sudo password.
