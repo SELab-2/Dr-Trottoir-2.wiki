@@ -15,7 +15,6 @@
 ### Frontend
 - [[Authentication]]
 - [[Services]]
-- [[Components]]
 ### Backend
 - [API](https://github.com/SELab-2/Dr-Trottoir-2/wiki/API)
 - [[DB Diagram]]
